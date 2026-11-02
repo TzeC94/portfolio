@@ -1,5 +1,13 @@
 # Teoh Tze Chian Portfolio Website
 
+The portfolio is now hosted on **Sites** at https://portfolio.teoh-0827.chatgpt.site.
+
+The GitHub Pages entry points redirect to the matching Sites pages, preserving query strings and section links. This repository retains the original website files and history as a backup. Future portfolio edits should be made in the Sites project.
+
+Sites project ID: `appgprj_6ae7f85bbd4c8191a3c63ac8c6fef9eb`.
+
+Original migration source: commit `95039f95254c3b3e1e5832d056f78d8782f096de`.
+
 Static multi-page portfolio website with a rugged Rust Console Edition-inspired visual direction.
 
 ## Structure
