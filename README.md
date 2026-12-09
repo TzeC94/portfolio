@@ -1,8 +1,10 @@
 # Teoh Tze Chian Portfolio Website
 
-The portfolio is now hosted on **Sites** at https://portfolio.teoh-0827.chatgpt.site.
+The portfolio is now hosted on **Cloudflare Workers** at https://portfolio.teoh-0827.workers.dev.
 
-The GitHub Pages entry points redirect to the matching Sites pages, preserving query strings and section links. This repository retains the original website files and history as a backup. Future portfolio edits should be made in the Sites project.
+The GitHub Pages entry points redirect to the matching Cloudflare pages, preserving query strings and section links. This repository retains the original website files and history as a backup.
+
+The current portfolio source is in the Sites project. To publish changes to the live site, redeploy its `dist/` directory to the `portfolio` Cloudflare Worker.
 
 Sites project ID: `appgprj_6ae7f85bbd4c8191a3c63ac8c6fef9eb`.
 
