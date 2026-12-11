@@ -1,6 +1,6 @@
 # Teoh Tze Chian Portfolio Website
 
-The portfolio is now hosted on **Cloudflare Workers** at https://portfolio.teoh-0827.workers.dev.
+The portfolio is now hosted on **Cloudflare Workers** at https://portfolio.tcmy.workers.dev.
 
 The GitHub Pages entry points redirect to the matching Cloudflare pages, preserving query strings and section links. This repository retains the original website files and history as a backup.
 
